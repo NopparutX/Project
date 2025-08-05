@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.container{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+nav{
+    padding: 1rem;
+    background-color: #333;
+}
+
+.nav-con{
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo  a{
+    font-size: 1.5rem;
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.menu li{
+    margin: 0 1rem;
+}
+
+.menu li a{
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.maincontent{
+background-color: darkgray;
+}
+
+.maincontent-con{
+    display: flex;
+}
+
+.maincontent-info{
+    width: 100%;
+    padding: 2rem;
+}
+
+.maincontent-info h3{
+    font-size: 2rem;
+}
+
+.maincontent-info p{
+    font-size: 1.2rem;
+    margin: 1rem 0;
+}
+
+.maincontent-info .maincontent-btn{
+    background-color: aqua;
+    color: black;
+    padding: 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.maincontent-img{
+    width: 100%;
+    padding: 2rem;
+}
+
+.content{
+    background-color: darkgrey;
+}
+
+.content-title{
+    padding: 2rem;
+}
+
+.content-title h3{
+    font-size: 2rem;
+}
+
+.content-title p{
+    font-size: 1.4rem;
+    margin: 1rem 0;
+    text-align: left;
+}
+
+.content-con{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 2.5rem;
+}
+
+.learn1{
+    background-color: cornsilk;
+}
+
+.learn-con{
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.learn-con h2{
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+.learn-con p{
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+.learn-con p2{
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    margin-top: 1rem;
+}
+
+.learn2{
+    background-color: lightcyan;
+}
+
+.learn2-con{
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.learn2-con h2{
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+.learn2-con p{
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+.learn3 {
+    background-color: lightgoldenrodyellow;
+}
+
+.learn3-con {
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.learn3-con h2 {
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+.learn3-con p {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+.learn4 {
+    background-color: lightcyan;
+}
+
+.learn4-con {
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.learn4-con h2 {
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+.learn4-con p {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+h1 {
+    font-size: 5rem;
+    text-align: center;
+    margin: 4rem 100px;
+}
+.sheet {
+    background-color: lightgray;
+    padding: 0.5rem;
+}
+
+.sheet-con {
+    padding: 2rem;
+    margin-bottom: จrem;
+}
+
+.sheet-con h1 {
+    font-size: 3.5rem;
+    margin: 0rem 0;
+    text-align: left;
+    display: flex;
+    justify-content: left;
+}
+
+.sheet-con p {
+    font-size: 3rem;
+    padding: 2.5rem 0;
+    color: rebeccapurple;
+    text-align: left;
+    display: flex;
+    justify-content: left;
+}
+
+.sheet-con a {
+    font-size: 2.3rem;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
